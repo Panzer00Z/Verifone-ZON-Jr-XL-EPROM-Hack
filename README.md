@@ -22,7 +22,7 @@
 | **Started** | June 2021 |
 | **Status** | Complete - custom messages running on the original terminal |
 | **Core hardware** | Verifone ZON Jr XL payment terminal, Zilog Z80 CPU, firmware EPROM, 28-pin ZIF DIP socket, breadboarded EPROM programmer |
-| **Design tools** | Screwdriver and spudger, desoldering, breadboarding, microscope lighting |
+| **Design tools** | Screwdriver and spudger, desoldering, EPROM programmer, firmware image editor, breadboarding, microscope lighting |
 | **Scope** | Teardown, EPROM identification and extraction, firmware read, modification, reprogram and refit |
 
 ## Overview
@@ -72,6 +72,20 @@ The programmer was kept on a breadboard and reached the terminal through a ribbo
 | Ribbon cable harness | Rainbow IDC harness reaching the terminal's programming connector | 1 |
 | Solderless breadboard | Prototype platform for the programmer | 1 |
 | Desoldering braid | Chip removal | as needed |
+
+### Software and tools
+
+This is a reverse-engineering and rework job, so the tooling is about getting at a firmware chip safely and then editing what comes out of it.
+
+| Tool | Category | What it was used for |
+|---|---|---|
+| Screwdriver and spudger | Assembly | Opening the terminal and freeing the display and its board without damaging the casing or the buttons. |
+| Desoldering braid and hot air | Assembly | Getting the DIP-28 firmware EPROM out of its footprint, so a ZIF socket could take its place and the step became repeatable rather than destructive. |
+| Soldering station | Assembly | Fitting the 28-pin ZIF socket into the vacated footprint. Doing this before the chip went back in is what made every later change a pull and a push. |
+| EPROM programmer | Test and measurement | A breadboarded rig that reads the chip and writes it back, reaching the terminal through a ribbon harness so the terminal could stay assembled while the firmware was worked on. |
+| Firmware image editor | Software | Editing the firmware image and comparing the original against the modified version. |
+| Solderless breadboard and jumper wire | Assembly | The programmer's own platform, so it could be rewired between attempts without a soldering iron. |
+| Microscope lighting | Test and measurement | Identifying the chip and reading its markings on a dense board - much of the identification depended on markings that are not visible under room light. |
 
 ### Build and testing
 
