@@ -78,19 +78,19 @@ The full sequence: opening the case, identifying the processor, building the rep
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-terminal-opened.jpg" width="93" alt="The opened terminal showing the main board with the module boards and the ribbon connectors"><br><sub>Terminal opened</sub></td>
-<td width="3100%" align="center"><img src="photos/02-terminal-rear-interior.jpg" width="93" alt="The inside of the rear housing showing the main PCB, the coin cell and the speaker"><br><sub>Rear interior</sub></td>
-<td width="3100%" align="center"><img src="photos/03-terminal-front.jpg" width="93" alt="The front of the terminal with the keypad, the card slot and the display"><br><sub>The terminal, front</sub></td>
+<td width="33%" align="center"><img src="photos/01-terminal-opened.jpg" width="280" alt="The opened terminal showing the main board with the module boards and the ribbon connectors"><br><sub>Terminal opened</sub></td>
+<td width="33%" align="center"><img src="photos/02-terminal-rear-interior.jpg" width="280" alt="The inside of the rear housing showing the main PCB, the coin cell and the speaker"><br><sub>Rear interior</sub></td>
+<td width="33%" align="center"><img src="photos/03-terminal-front.jpg" width="280" alt="The front of the terminal with the keypad, the card slot and the display"><br><sub>The terminal, front</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/04-z80-cpu-close-up.jpg" width="93" alt="Close-up of the Zilog Z80 processor removed from the board"><br><sub>The Z80 processor</sub></td>
-<td width="3100%" align="center"><img src="photos/05-z80-in-hand.jpg" width="93" alt="The processor held between fingers with a paper label identifying it"><br><sub>Processor identified</sub></td>
-<td width="3100%" align="center"><img src="photos/06-z80-in-hand-detail.jpg" width="93" alt="The processor in hand, showing the full markings"><br><sub>Processor markings</sub></td>
+<td width="33%" align="center"><img src="photos/04-z80-cpu-close-up.jpg" width="280" alt="Close-up of the Zilog Z80 processor removed from the board"><br><sub>The Z80 processor</sub></td>
+<td width="33%" align="center"><img src="photos/05-z80-in-hand.jpg" width="280" alt="The processor held between fingers with a paper label identifying it"><br><sub>Processor identified</sub></td>
+<td width="33%" align="center"><img src="photos/06-z80-in-hand-detail.jpg" width="280" alt="The processor in hand, showing the full markings"><br><sub>Processor markings</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/07-replacement-setup.jpg" width="93" alt="The development board and ribbon harness on the bench next to the terminal"><br><sub>Replacement setup</sub></td>
-<td width="3100%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="93" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
-<td width="3100%" align="center"><img src="photos/09-ribbon-harness-to-breadboard.jpg" width="93" alt="The ribbon harness running from the development board to the breadboard"><br><sub>Harness to the breadboard</sub></td>
+<td width="33%" align="center"><img src="photos/07-replacement-setup.jpg" width="280" alt="The development board and ribbon harness on the bench next to the terminal"><br><sub>Replacement setup</sub></td>
+<td width="33%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="280" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
+<td width="33%" align="center"><img src="photos/09-ribbon-harness-to-breadboard.jpg" width="280" alt="The ribbon harness running from the development board to the breadboard"><br><sub>Harness to the breadboard</sub></td>
 </tr>
 </table>
 </div>
@@ -126,33 +126,33 @@ The full sequence: opening the case, identifying the processor, building the rep
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-terminal-opened.jpg" width="93" alt="The opened terminal showing the main board with the module boards and the ribbon connectors"><br><sub>Terminal opened</sub></td>
-<td width="3100%" align="center"><img src="photos/02-terminal-rear-interior.jpg" width="93" alt="The inside of the rear housing showing the main PCB, the coin cell and the speaker"><br><sub>Rear interior</sub></td>
-<td width="3100%" align="center"><img src="photos/03-terminal-front.jpg" width="93" alt="The front of the terminal with the keypad, the card slot and the display"><br><sub>The terminal, front</sub></td>
+<td width="33%" align="center"><img src="photos/01-terminal-opened.jpg" width="280" alt="The opened terminal showing the main board with the module boards and the ribbon connectors"><br><sub>Terminal opened</sub></td>
+<td width="33%" align="center"><img src="photos/02-terminal-rear-interior.jpg" width="280" alt="The inside of the rear housing showing the main PCB, the coin cell and the speaker"><br><sub>Rear interior</sub></td>
+<td width="33%" align="center"><img src="photos/03-terminal-front.jpg" width="280" alt="The front of the terminal with the keypad, the card slot and the display"><br><sub>The terminal, front</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/04-z80-cpu-close-up.jpg" width="93" alt="Close-up of the Zilog Z80 processor removed from the board"><br><sub>The Z80 processor</sub></td>
-<td width="3100%" align="center"><img src="photos/05-z80-in-hand.jpg" width="93" alt="The processor held between fingers with a paper label identifying it"><br><sub>Processor identified</sub></td>
-<td width="3100%" align="center"><img src="photos/06-z80-in-hand-detail.jpg" width="93" alt="The processor in hand, showing the full markings"><br><sub>Processor markings</sub></td>
+<td width="33%" align="center"><img src="photos/04-z80-cpu-close-up.jpg" width="280" alt="Close-up of the Zilog Z80 processor removed from the board"><br><sub>The Z80 processor</sub></td>
+<td width="33%" align="center"><img src="photos/05-z80-in-hand.jpg" width="280" alt="The processor held between fingers with a paper label identifying it"><br><sub>Processor identified</sub></td>
+<td width="33%" align="center"><img src="photos/06-z80-in-hand-detail.jpg" width="280" alt="The processor in hand, showing the full markings"><br><sub>Processor markings</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/07-replacement-setup.jpg" width="93" alt="The development board and ribbon harness on the bench next to the terminal"><br><sub>Replacement setup</sub></td>
-<td width="3100%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="93" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
-<td width="3100%" align="center"><img src="photos/09-ribbon-harness-to-breadboard.jpg" width="93" alt="The ribbon harness running from the development board to the breadboard"><br><sub>Harness to the breadboard</sub></td>
+<td width="33%" align="center"><img src="photos/07-replacement-setup.jpg" width="280" alt="The development board and ribbon harness on the bench next to the terminal"><br><sub>Replacement setup</sub></td>
+<td width="33%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="280" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
+<td width="33%" align="center"><img src="photos/09-ribbon-harness-to-breadboard.jpg" width="280" alt="The ribbon harness running from the development board to the breadboard"><br><sub>Harness to the breadboard</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/10-harness-into-terminal.jpg" width="93" alt="The ribbon harness plugged into the terminal's internal connector"><br><sub>Harness into the terminal</sub></td>
-<td width="3100%" align="center"><img src="photos/11-replacement-board-in-terminal.jpg" width="93" alt="Close-up of the development board mounted alongside the terminal with its status LED lit"><br><sub>Replacement board, close up</sub></td>
-<td width="3100%" align="center"><img src="photos/12-display-driven.jpg" width="93" alt="The terminal's original display showing output, with the replacement board connected"><br><sub>Original display, driven</sub></td>
+<td width="33%" align="center"><img src="photos/10-harness-into-terminal.jpg" width="280" alt="The ribbon harness plugged into the terminal's internal connector"><br><sub>Harness into the terminal</sub></td>
+<td width="33%" align="center"><img src="photos/11-replacement-board-in-terminal.jpg" width="280" alt="Close-up of the development board mounted alongside the terminal with its status LED lit"><br><sub>Replacement board, close up</sub></td>
+<td width="33%" align="center"><img src="photos/12-display-driven.jpg" width="280" alt="The terminal's original display showing output, with the replacement board connected"><br><sub>Original display, driven</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/13-harness-and-breadboard-detail.jpg" width="93" alt="Detail of the ribbon harness and the breadboard"><br><sub>Harness and breadboard</sub></td>
-<td width="3100%" align="center"><img src="photos/14-complete-setup.jpg" width="93" alt="The complete setup: development board, breadboard and terminal together"><br><sub>The complete setup</sub></td>
-<td width="3100%" align="center"><img src="photos/15-terminal-running.jpg" width="93" alt="The terminal running its own routine on the original display"><br><sub>Terminal running</sub></td>
+<td width="33%" align="center"><img src="photos/13-harness-and-breadboard-detail.jpg" width="280" alt="Detail of the ribbon harness and the breadboard"><br><sub>Harness and breadboard</sub></td>
+<td width="33%" align="center"><img src="photos/14-complete-setup.jpg" width="280" alt="The complete setup: development board, breadboard and terminal together"><br><sub>The complete setup</sub></td>
+<td width="33%" align="center"><img src="photos/15-terminal-running.jpg" width="280" alt="The terminal running its own routine on the original display"><br><sub>Terminal running</sub></td>
 </tr>
 <tr>
-<td width="3100%" align="center"><img src="photos/16-setup-with-laptop.jpg" width="93" alt="The setup next to a laptop, with the replacement board connected to it"><br><sub>Setup with the laptop</sub></td>
-<td width="3100%" align="center"><img src="photos/17-breadboard-and-board.jpg" width="93" alt="The breadboard and replacement board on their own"><br><sub>Breadboard and board</sub></td>
+<td width="33%" align="center"><img src="photos/16-setup-with-laptop.jpg" width="280" alt="The setup next to a laptop, with the replacement board connected to it"><br><sub>Setup with the laptop</sub></td>
+<td width="33%" align="center"><img src="photos/17-breadboard-and-board.jpg" width="280" alt="The breadboard and replacement board on their own"><br><sub>Breadboard and board</sub></td>
 </tr>
 </table>
 </div>
