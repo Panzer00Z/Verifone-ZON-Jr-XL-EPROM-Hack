@@ -100,7 +100,7 @@ The full sequence: opening the terminal, identifying and pulling the EPROM, the 
 
 ### Results
 
-**What worked**
+**What went well**
 
 - The teardown went cleanly and the terminal stayed intact, which made every later step reversible.
 - The label on the chip identified the part and the firmware revision, which made the documentation side of it quick.
@@ -108,7 +108,7 @@ The full sequence: opening the terminal, identifying and pulling the EPROM, the 
 - Putting the ZIF socket in before the chip went back was the decision that made the rest of the work cheap - every later change was a pull and a push.
 - The terminal running a message of my own on its own display, from its own firmware, is the result the whole project was aiming at.
 
-**What did not work**
+**What went wrong**
 
 - The ribbon harness is bulky and fragile, and it was the source of most of the intermittent behaviour during the work.
 - Working through a breadboard with many jumpers made intermittent faults hard to isolate.
