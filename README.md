@@ -4,7 +4,7 @@
 
 **Desolder, read, rewrite and refit the firmware EPROM in a Verifone ZON Jr XL payment terminal, then run custom messages on its own display.**
 
-<p><img src="https://img.shields.io/badge/Complete%20-%20custom%20messages%20running%20on%20the%20original%20terminal-1a7f37" alt="Complete - custom messages running on the original terminal" height="20"> &nbsp; <img src="https://img.shields.io/badge/Little%20Project-0969da" alt="Little Project" height="20"></p>
+<p><img src="https://img.shields.io/badge/Complete%20-%20custom%20messages%20running%20on%20the%20original%20terminal-1a7f37" alt="Complete - custom messages running on the original terminal" height="20"></p>
 
 <p><img src="https://img.shields.io/badge/Reverse%20Engineering-0969da" alt="Reverse Engineering" height="20"> <img src="https://img.shields.io/badge/Z80-0969da" alt="Z80" height="20"> <img src="https://img.shields.io/badge/Verifone-0969da" alt="Verifone" height="20"> <img src="https://img.shields.io/badge/EPROM-0969da" alt="EPROM" height="20"> <img src="https://img.shields.io/badge/Hardware%20Hacking-0969da" alt="Hardware Hacking" height="20"></p>
 
@@ -18,7 +18,7 @@
 
 |  |  |
 |---|---|
-| **Category** | Little Project &middot; Reverse engineering and firmware modification |
+| **Focus** | Reverse engineering and firmware modification |
 | **Started** | June 2021 |
 | **Status** | Complete - custom messages running on the original terminal |
 | **Core hardware** | Verifone ZON Jr XL payment terminal, Zilog Z80 CPU, firmware EPROM, 28-pin ZIF DIP socket, breadboarded EPROM programmer |
