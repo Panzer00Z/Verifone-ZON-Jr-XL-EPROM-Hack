@@ -2,7 +2,7 @@
 
 # Verifone ZON Jr XL EPROM Hack
 
-**Desolder, read, rewrite and refit the firmware EPROM in a Verifone ZON Jr XL payment terminal, then run custom messages on its own display.**
+**Remove, read, rewrite and refit the firmware EPROM in a Verifone ZON Jr XL payment terminal, then run custom messages on its own display.**
 
 <p><img src="https://img.shields.io/badge/Complete%20-%20custom%20messages%20running%20on%20the%20original%20terminal-1a7f37" alt="Complete - custom messages running on the original terminal" height="20"></p>
 
@@ -22,14 +22,14 @@
 | **Started** | June 2021 |
 | **Status** | Complete - custom messages running on the original terminal |
 | **Core hardware** | Verifone ZON Jr XL payment terminal, Zilog Z80 CPU, firmware EPROM, 28-pin ZIF DIP socket, breadboarded EPROM programmer |
-| **Design tools** | Screwdriver and spudger, desoldering, EPROM programmer, firmware image editor, breadboarding, microscope lighting |
+| **Design tools** | Screwdriver and spudger, chip removal, EPROM programmer, firmware image editor, breadboarding, microscope lighting |
 | **Scope** | Teardown, EPROM identification and extraction, firmware read, modification, reprogram and refit |
 
 ## Overview
 
 A Verifone ZON Jr XL credit card terminal, opened up. The machine runs a Zilog Z80 and keeps its firmware in a DIP-28 EPROM on the main board. The display, the keypad and the card reader all belong to the terminal itself, and the firmware is what drives them.
 
-The work in this project is on that EPROM. I desoldered it from the board, read its contents, changed the firmware so the terminal would display my own messages, and wrote it back. The chip then went back into the circuit on a ZIF socket, so the next time it needed to be swapped it could be pulled out without touching a soldering iron.
+The work in this project is on that EPROM. I removed it from the board, read its contents, changed the firmware so the terminal would display my own messages, and wrote it back. The chip then went back into the circuit on a ZIF socket, so the next time it needed to be swapped it could be pulled out without touching a soldering iron.
 
 The rig around it is deliberately simple: a breadboarded EPROM programmer, a rainbow ribbon harness that reaches the terminal's programming connector, and the terminal itself. Nothing here touches the payment network and no transaction data was captured - the point was to understand the firmware and then change it.
 
@@ -45,9 +45,9 @@ The rig around it is deliberately simple: a breadboarded EPROM programmer, a rai
 
 Nothing was modified until the teardown was complete and the EPROM had been positively identified from its markings, so the terminal's original behaviour could still be observed at each step.
 
-The EPROM was desoldered out of its footprint rather than lifted off a clip, because the socket position on the board was needed later.
+The EPROM came out of the board without any desoldering, because the socket position on the board was needed later.
 
-A ZIF socket was soldered into the vacated footprint before the chip went back in, which turned a destructive step into a repeatable one.
+A ZIF socket was soldered into the vacated footprint before the chip went back in, which turned every later firmware change into a pull and a push.
 
 The programmer was kept on a breadboard and reached the terminal through a ribbon harness, so the terminal could stay assembled while the firmware was worked on.
 
@@ -56,7 +56,7 @@ The programmer was kept on a breadboard and reached the terminal through a ribbo
 | Decision | Reasoning |
 |---|---|
 | Modify the firmware rather than replace the terminal's hardware | The terminal's own display, keypad and card reader are the interesting part. Changing the firmware keeps all of them and still proves the machine was understood. |
-| Refit the EPROM on a ZIF socket | The chip can then be pulled and replaced without desoldering, which makes every later experiment cheap. |
+| Refit the EPROM on a ZIF socket | The chip can then be pulled and replaced by hand, which makes every later experiment cheap. |
 | Keep the programmer on a breadboard | The work was iterative, and a breadboard could be changed between attempts without a soldering iron. |
 | Work under microscope lighting | The board is dense, and much of the identification depended on reading markings that are not visible under room light. |
 
@@ -66,12 +66,11 @@ The programmer was kept on a breadboard and reached the terminal through a ribbo
 |---|---|---|
 | Verifone ZON Jr XL | Payment terminal with keypad, display and card reader | 1 |
 | Firmware EPROM | DIP-28, removed from the main board and reprogrammed | 1 |
-| ZIF DIP socket | 28-pin, 2.54 mm pitch, so the EPROM can be swapped without desoldering | 1 |
+| ZIF DIP socket | 28-pin, 2.54 mm pitch, so the EPROM can be swapped by hand | 1 |
 | Zilog Z80 | The terminal's own processor, left in place | 1 |
 | EPROM programmer | Breadboarded rig for reading and writing the chip | 1 |
 | Ribbon cable harness | Rainbow IDC harness reaching the terminal's programming connector | 1 |
 | Solderless breadboard | Prototype platform for the programmer | 1 |
-| Desoldering braid | Chip removal | as needed |
 
 ### Software and tools
 
@@ -80,7 +79,6 @@ This is a reverse-engineering and rework job, so the tooling is about getting at
 | Tool | Category | What it was used for |
 |---|---|---|
 | Screwdriver and spudger | Assembly | Opening the terminal and freeing the display and its board without damaging the casing or the buttons. |
-| Desoldering braid and hot air | Assembly | Getting the DIP-28 firmware EPROM out of its footprint, so a ZIF socket could take its place and the step became repeatable rather than destructive. |
 | Soldering station | Assembly | Fitting the 28-pin ZIF socket into the vacated footprint. Doing this before the chip went back in is what made every later change a pull and a push. |
 | EPROM programmer | Test and measurement | A breadboarded rig that reads the chip and writes it back, reaching the terminal through a ribbon harness so the terminal could stay assembled while the firmware was worked on. |
 | Firmware image editor | Software | Editing the firmware image and comparing the original against the modified version. |
@@ -101,11 +99,10 @@ The full sequence: opening the terminal, identifying and pulling the EPROM, the 
 </tr>
 <tr>
 <td width="33%" align="center"><img src="photos/04-eprom-close-up.jpg" width="280" alt="Close-up of the firmware EPROM with its paper label, removed from the board"><br><sub>The EPROM</sub></td>
-<td width="33%" align="center"><img src="photos/05-eprom-in-hand.jpg" width="280" alt="The EPROM held between fingers with its paper label identifying it"><br><sub>Chip identified</sub></td>
 <td width="33%" align="center"><img src="photos/06-eprom-in-hand-detail.jpg" width="280" alt="The EPROM in hand, showing the full markings"><br><sub>Chip markings</sub></td>
+<td width="33%" align="center"><img src="photos/07-programmer-setup.jpg" width="280" alt="The breadboarded programmer and the ribbon harness on the bench next to the terminal"><br><sub>Programming setup</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/07-programmer-setup.jpg" width="280" alt="The breadboarded programmer and the ribbon harness on the bench next to the terminal"><br><sub>Programming setup</sub></td>
 <td width="33%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="280" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
 <td width="33%" align="center"><img src="photos/09-harness-to-programmer.jpg" width="280" alt="The ribbon harness running from the terminal to the breadboarded programmer"><br><sub>Harness to the programmer</sub></td>
 </tr>
@@ -150,26 +147,22 @@ The full sequence: opening the terminal, identifying and pulling the EPROM, the 
 </tr>
 <tr>
 <td width="33%" align="center"><img src="photos/04-eprom-close-up.jpg" width="280" alt="Close-up of the firmware EPROM with its paper label, removed from the board"><br><sub>The EPROM</sub></td>
-<td width="33%" align="center"><img src="photos/05-eprom-in-hand.jpg" width="280" alt="The EPROM held between fingers with its paper label identifying it"><br><sub>Chip identified</sub></td>
 <td width="33%" align="center"><img src="photos/06-eprom-in-hand-detail.jpg" width="280" alt="The EPROM in hand, showing the full markings"><br><sub>Chip markings</sub></td>
+<td width="33%" align="center"><img src="photos/07-programmer-setup.jpg" width="280" alt="The breadboarded programmer and the ribbon harness on the bench next to the terminal"><br><sub>Programming setup</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/07-programmer-setup.jpg" width="280" alt="The breadboarded programmer and the ribbon harness on the bench next to the terminal"><br><sub>Programming setup</sub></td>
 <td width="33%" align="center"><img src="photos/08-bench-with-inspection-lighting.jpg" width="280" alt="The whole setup under blue inspection lighting"><br><sub>Bench under inspection lighting</sub></td>
 <td width="33%" align="center"><img src="photos/09-harness-to-programmer.jpg" width="280" alt="The ribbon harness running from the terminal to the breadboarded programmer"><br><sub>Harness to the programmer</sub></td>
+<td width="33%" align="center"><img src="photos/10-harness-into-terminal.jpg" width="280" alt="The ribbon harness plugged into the terminal's internal programming connector"><br><sub>Harness into the terminal</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/10-harness-into-terminal.jpg" width="280" alt="The ribbon harness plugged into the terminal's internal programming connector"><br><sub>Harness into the terminal</sub></td>
 <td width="33%" align="center"><img src="photos/11-main-board-close-up.jpg" width="280" alt="Close-up of the terminal's main board inside the case, with its large ICs, the coin cell and the buzzer"><br><sub>Main board, close up</sub></td>
 <td width="33%" align="center"><img src="photos/12-terminal-and-board-on-the-desk.jpg" width="280" alt="The terminal and its opened board side by side on the bench"><br><sub>Terminal and board</sub></td>
+<td width="33%" align="center"><img src="photos/13-harness-and-programmer-detail.jpg" width="280" alt="Detail of the ribbon harness and the breadboarded programmer"><br><sub>Harness and programmer</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/13-harness-and-programmer-detail.jpg" width="280" alt="Detail of the ribbon harness and the breadboarded programmer"><br><sub>Harness and programmer</sub></td>
 <td width="33%" align="center"><img src="photos/14-complete-setup.jpg" width="280" alt="The complete setup: programmer, breadboard and terminal together"><br><sub>The complete setup</sub></td>
 <td width="33%" align="center"><img src="photos/15-custom-message-on-display.jpg" width="280" alt="The terminal's own display showing a custom message from the modified firmware"><br><sub>Custom message on the display</sub></td>
-</tr>
-<tr>
-<td width="33%" align="center"><img src="photos/16-setup-with-laptop.jpg" width="280" alt="The setup next to a laptop, with the programmer connected to it"><br><sub>Setup with the laptop</sub></td>
 <td width="33%" align="center"><img src="photos/17-programmer-and-terminal-board.jpg" width="280" alt="The breadboarded programmer and the terminal's board on their own"><br><sub>Programmer and board</sub></td>
 </tr>
 </table>
